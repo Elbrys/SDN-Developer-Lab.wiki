@@ -39,7 +39,7 @@ This page describes how to get our custom virtual machine image that provides to
         1.  Run the FirstSwitch.py application providing it with the required set of flags (be sure you are superuser, the prompt should be a # not a >)
 
         ```bash
-        python FirstSwitch.py --id _**SDN App Id**_ --server _**Controller IP Address**_ --port <Controller OpenFlow Port>
+        python FirstSwitch.py --id <SDN App Id> --server <Controller IP Address> --port <Controller OpenFlow Port>
         ```
         * Where:
             * _**SDN App Id**_:  SDN App Id found in the header of the 'SDN Applications' table on the [SDN Developer Lab](http://sdn-developer.elbrys.com) screen.
