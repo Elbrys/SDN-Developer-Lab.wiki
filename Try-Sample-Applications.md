@@ -1,11 +1,7 @@
 This page provides you with sample applications to both try out as well as learn from.
 
 ### Prerequisites
-   - A free account on Elbrys SDN Developer Lab 
-       - Go to http://sdn-developer.elbrys.com and sign-up (or logon with your github account)
-   - An OpenFlow switch connected to it (virtual (Mininet) switch will work)
-       - Go to [[Connect Network Device|Connect-Network-Device]] and follow the instructions there
-   - Python 2.7
+   - Check that you meet the [[Prerequisites|Prerequisites]]
 
 ### Applications
 * [Start with this application as your first](https://github.com/Elbrys/FirstSdnApp)
