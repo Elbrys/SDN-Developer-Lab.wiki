@@ -8,8 +8,6 @@ Once you have done the [[Quick Start Guide|Quick-Start-Guide]] you can modify yo
 
 This Wiki provides the most up to date information for working with it.  Get started with these steps:
 
-1. [Create a free account on SDN Developer Lab](http://sdn-developer.elbrys.com/)
-1. On your SDN Developer Lab select a controller distribution and click 'Start' to get your SDN controller running.
 1. [[Connect one or more network devices to your SDN Developer Lab|Connect-Network-Device]]
 1. [[Try out a sample application on your connected network device(s)|Try-Sample-Applications]]
 1. Create your own SDN application using resources based on API
