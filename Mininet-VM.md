@@ -13,11 +13,6 @@ This page describes how to get our custom virtual machine image that provides to
         1.  A new terminal window will open and you will see the virtual machine starting
     1. In the running virtual machine
         1.  Login with mininet as the username and mininet as the password.
-        1.  Become super user
-
-        ```bash
-        sudo su
-        ```
         1.  Start dhcp client on eth1 interface
 
         ```bash
@@ -33,7 +28,11 @@ This page describes how to get our custom virtual machine image that provides to
         ```bash
         git pull
         ```
+        1.  Become super user
 
+        ```bash
+        sudo su
+        ```
         1.  Run the FirstSwitch.py application providing it with the required set of flags (be sure you are superuser, the prompt should be a # not a >)
 
         ```bash
