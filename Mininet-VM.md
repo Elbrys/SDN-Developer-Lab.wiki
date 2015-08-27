@@ -39,12 +39,12 @@ This page describes how to get our custom virtual machine image that provides to
         1.  Run the FirstSwitch.py application providing it with the required set of flags (be sure you are superuser, the prompt should be a # not a >)
 
         ```bash
-        python FirstSwitch.py --id <SDN App Id> --server <Controller IP Address> --port <Controller OpenFlow Port>
+        python FirstSwitch.py --id _**SDN App Id**_ --server _**Controller IP Address**_ --port <Controller OpenFlow Port>
         ```
         * Where:
-            * <SDN App Id>:  SDN App Id found in the header of the 'SDN Applications' table on the [SDN Developer Lab](http://sdn-developer.elbrys.com) screen.
-            * <Controller IP Address>:  IP Address of controller found in the 'SDN Controller' table on the [SDN Developer Lab](http://sdn-developer.elbrys.com) screen.
-            * <Controller OpenFlow Port>:  TCP port number that the controller is listening on for OpenFlow connections.  It is found in the 'SDN Controller' table on the [SDN Developer Lab](http://sdn-developer.elbrys.com) screen.
+            * _**SDN App Id**_:  SDN App Id found in the header of the 'SDN Applications' table on the [SDN Developer Lab](http://sdn-developer.elbrys.com) screen.
+            * _**Controller IP Address**_:  IP Address of controller found in the 'SDN Controller' table on the [SDN Developer Lab](http://sdn-developer.elbrys.com) screen.
+            * _**Controller OpenFlow Port**_:  TCP port number that the controller is listening on for OpenFlow connections.  It is found in the 'SDN Controller' table on the [SDN Developer Lab](http://sdn-developer.elbrys.com) screen.
         1.  At this point Mininet runs, creates a virtual switch, connects it to your SDN Developer Lab and connects two virtual hosts (endpoints) to the virtual switch.  Leave this window open and running.
         1.  Return to [[Quick Start Guide|Quick-Start-Guide]]
         
