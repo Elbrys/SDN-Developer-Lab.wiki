@@ -3,9 +3,9 @@ The Elbrys SDN Developer Portal wants everyone to benefit from each other's issu
 ### StackOverflow
 1.  Go to [StackOverflow](http://stackoverflow.com/)
 2.  In the upper right corner click 'Ask Question'
-3.  Ask your question and then add the tag: elbrys
+3.  Ask your question and then add the tag: elbrys  (this is how we will find your question)
 
 ### OpenDaylight
 1.  Go to [OpenDaylight's Q&A section](https://ask.opendaylight.org/questions/)
 2.  In the upper right corner click 'Ask Your Question'
-3.  In your question include #elbrys somewhere in it.  This is how we will find your question.
+3.  In your question include #elbrys somewhere in it (this is how we will find your question).
