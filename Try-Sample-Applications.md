@@ -7,7 +7,7 @@ This page provides you with sample applications to both try out as well as learn
 * [Start with this application as your first](https://github.com/Elbrys/FirstSdnApp)
 * Checkout these sample applications:
     * [Python RESTCONF sample applications](http://github.com/brcdcomm/pybvcsamples)
-    * [Perl RESTCONF sample applications](http://github.com/brcdcomm/perlbvcsamples)
+    * [Perl RESTCONF sample applications](http://github.com/brcdcomm/perlbscsamples)
     * [Ruby RESTCONF sample applications](http://github.com/brcdcomm/rubybvcsamples)
 
 
