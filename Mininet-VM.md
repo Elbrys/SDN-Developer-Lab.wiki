@@ -7,7 +7,7 @@ This page describes how to get our custom virtual machine image that provides to
     1. Copy the .OVA file to a safe location such as where you store your documents.  Remember the location.
     1. Open VirtualBox
         1.  Select File:Import Appliance
-        1.  Browse to the .OVA file and select it
+        1.  Browse to the .OVA file and select it, it will take some time to load this OVA.
         1.  Highlight the newly imported virtual machine named: Elbrys SDN Developer Portal Virtual Switch
         1.  Select 'Start'
         1.  A new terminal window will open and you will see the virtual machine starting
