@@ -3,7 +3,7 @@ This page lists the prerequisites to working with the Elbrys SDN Developer Lab. 
 1. A computer that meets the following requirements:
     1. **internet connection** - if you are seeing this Wiki page you have this covered.
     1. **Python 2.7.x** - a programming language. NOTE: you can use other languages in the future, but Python is the common language we use for demos and samples.
-        1. Test if your system already has it
+        1. Test if your system already has it, in a terminal window enter:
 
          ```bash
          python --version
@@ -16,7 +16,7 @@ This page lists the prerequisites to working with the Elbrys SDN Developer Lab. 
           - If it is not installed, then install it: https://wiki.python.org/moin/BeginnersGuide/Download
 
     1. **PIP** - a Python package management tool for installing Python libraries and tools. 
-        - Test if your system already has it:
+        - Test if your system already has it, in a terminal enter:
 
          ```bash
          pip --version
@@ -28,7 +28,7 @@ This page lists the prerequisites to working with the Elbrys SDN Developer Lab. 
          ```
          - If it is not installed, then follow the install instructions here: https://pip.pypa.io/en/latest/installing.html 
     1. **Git** - a tool for getting sample source code.
-        - Test if your system already has it, open a terminal windows and enter:
+        - Test if your system already has it, in a terminal window enter:
 
         ```bash
         git --version
