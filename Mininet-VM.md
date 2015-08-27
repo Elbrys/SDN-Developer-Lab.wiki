@@ -2,13 +2,6 @@ This page describes how to get our custom virtual machine image that provides to
 
 1.  Be sure you meet the [[Prerequisites|Prerequisites]]
 1.  On your computer:
-    1.  Go to your SDN Developer Lab page and look at the 'SDN Controller' table.  In the header collect this information [you must have a controller in the running state otherwise this information will appear as '?']:
-        1.  IP Address
-        1.  REST API Port
-        1.  OpenFlow Port
-    1. On Developer Lab Page scroll down to the 'SDN Applications' table.  In the header collect this information [you must have a controller in the running state otherwise this information will appear as '?']:
-        1.  SDN App ID
-        1.  SDN App Secret
     1. On Developer Lab page scroll down to the 'Devices' table.  In the header click the link 'Download Mininet VM'.  This is a large file, it will take some time to download.
     1. Once the Mininet VM has completed downloading you will have a .OVA file in your downloads folder.
     1. Copy the .OVA file to a safe location such as where you store your documents.  Remember the location.
