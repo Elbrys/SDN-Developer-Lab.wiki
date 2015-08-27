@@ -2,7 +2,7 @@ This page describes how to get our custom virtual machine image that provides to
 
 1.  Be sure you meet the [[Prerequisites|Prerequisites]]
 1.  On your computer:
-    1. On Developer Lab page scroll down to the 'Devices' table.  In the header click the link 'Download Mininet VM'.  This is a large file, it will take some time to download.
+    1. On [SDN Developer Lab](http://sdn-developer.elbrys.com) scroll down to the 'Devices' table.  In the header click the link 'Download Mininet VM'.  This is a large file, it will take some time to download.
     1. Once the Mininet VM has completed downloading you will have a .OVA file in your downloads folder.
     1. Copy the .OVA file to a safe location such as where you store your documents.  Remember the location.
     1. Open VirtualBox
