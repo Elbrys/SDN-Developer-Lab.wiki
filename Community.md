@@ -13,6 +13,6 @@ We want everyone to benefit from each other's issues, questions and answers.  To
 4.  Check out other [OpenDaylight Questions/Answers related to Elbrys SDN Developer Portal](https://ask.opendaylight.org/questions/scope:all/tags:sdnDevLab/)
 
 ### Paid SDN Developer Lab Customers
-If you have a paid subscription to SDN Developer Lab (See [pricing](http://dev.elbrys.com/?page_id=259) ) and you would prefer your question to be private then please send an email to:  mailto:support@elbrys.com
+If you have a paid subscription to SDN Developer Lab (See [pricing](http://dev.elbrys.com/?page_id=259) ) and you would prefer your question to be private then please send an email to:  support@elbrys.com
 
 We strongly encourage you to use the public forums though so that the benefits can be had by the whole community.
