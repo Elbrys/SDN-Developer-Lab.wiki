@@ -6,6 +6,8 @@ The SDN Developer Lab is a sandbox environment to get you writing Software Defin
 Follow our [[Quick Start Guide|Quick-Start-Guide]] to go from nothing to your first running SDN application in 10 minutes.
 
 ### Other Resources
+Once you have completed the Quickstart, this section provides resources for modifying your laboratory as well as writing applications that use your Developer Lab.
+
 1. [[Connect one or more network devices to your SDN Developer Lab|Connect-Network-Device]]
 1. [[Try out a sample application on your connected network device(s)|Try-Sample-Applications]]
 1. Create your own SDN application using resources based on API
