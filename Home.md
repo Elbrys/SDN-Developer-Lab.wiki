@@ -1,5 +1,3 @@
-This is the home page for the Elbrys SDN Developer Lab Wiki.  
-
 The SDN Developer Lab is a sandbox environment to get you writing Software Defined Networking (SDN) applications quickly and with fewer headaches.
 
 ### Quickstart
