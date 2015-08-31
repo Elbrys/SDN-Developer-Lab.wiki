@@ -11,4 +11,4 @@ Once you have done the [[Quick Start Guide|Quick-Start-Guide]] you can modify yo
 1. Create your own SDN application using resources based on API
     1. [[OpenNAC API - a high level API for managing endpoints via access policies|OpenNAC-API]]
     1. [[RESTCONF API - the standard OpenDaylight API|RestConf-API]]
-1. Ask a question or search for an answer in our [[Communities|Community]]
+1. Ask a question or search for an answer in our [[Communities|Community and Support]]
