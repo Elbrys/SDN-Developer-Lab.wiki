@@ -20,7 +20,7 @@ This page walks you through running your first RESTCONF application.
     ```
 
 * Where:
-     * _**Id**_:  Currently this is always: admin   For OpenNAC apps and a future version of the Lab it will be the SDN App Id found in the header of the 'SDN Applications' table on the [SDN Developer Lab](http://sdn-developer.elbrys.com) screen.
+     * _**ID**_:  Currently this is always: admin   For OpenNAC apps and a future version of the Lab it will be the SDN App Id found in the header of the 'SDN Applications' table on the [SDN Developer Lab](http://sdn-developer.elbrys.com) screen.
      * _**SECRET**_:  Currently this is always: admin   For OpenNAC apps and a future version of the Lab it will be the SDN App Secret found in the header of the 'SDN Applications' table on the [SDN Developer Lab](http://sdn-developer.elbrys.com) screen.  You will need to click the 'eyeball' icon to reveal the secret.
      * _**IP**_:  IP Address of controller found in the 'SDN Controller' table on the [SDN Developer Lab](http://sdn-developer.elbrys.com) screen.
      * **_RPORT_**:  TCP port number of the RESTCONF API of the controller found in the 'SDN Controller' table on the [SDN Developer Lab](http://sdn-developer.elbrys.com) screen.
