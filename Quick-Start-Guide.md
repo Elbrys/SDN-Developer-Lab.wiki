@@ -1,4 +1,5 @@
 This page will get you from nothing to your first running SDN Application (RESTCONF API) in 10 minutes.
+There is a video walkthrough of this guide here:  https://www.youtube.com/watch?v=SjjnPr_bins
 
 ### Quick Start Steps
 1. [Create and logon to your own SDN Developer Lab - It is free](http://sdn-developer.elbrys.com/)
