@@ -14,5 +14,4 @@ This page provides you with sample applications to both try out as well as learn
 
 ### OpenNAC API Applications
 * [Start with this application as your first](https://github.com/Elbrys/FirstSdnApp)
-    * Follow the [[Quickstart|Quick-Start-Guide]]
 * [Checkout other OpenNAC applications with increasing functions/complexity](https://github.com/Elbrys/OpenNAC-API-Samples)
