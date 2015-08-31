@@ -9,4 +9,5 @@ The Elbrys SDN Developer Portal wants everyone to benefit from each other's issu
 ### OpenDaylight
 1.  Go to [OpenDaylight's Q&A section](https://ask.opendaylight.org/questions/)
 2.  In the upper right corner click 'Ask Your Question'
-3.  In your question include #elbrys somewhere in it (this is how we will find your question).
+3.  Ask your question and then include the tag: elbrys  (this is how we will find your question).  You will probably also want to add tags like dlux or openflow depending on your question.
+4.  Check out other [OpenDaylight Questions/Answers related to Elbrys SDN Developer Portal](https://ask.opendaylight.org/questions/scope:all/tags:elbrys/)
