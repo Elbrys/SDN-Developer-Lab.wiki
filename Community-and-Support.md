@@ -1,12 +1,12 @@
 We want everyone to benefit from each other's issues, questions, answers and ideas.  To that end we are using existing Q&A sites for providing answers.  You may select your favorite site below and post your question.  We are watching these and will answer you asap. 
 
-### StackOverflow Elbrys Q&A
+### StackOverflow SDN Developer Lab Q&A
 1.  Go to [StackOverflow](http://stackoverflow.com/)
 2.  In the upper right corner click 'Ask Question'
 3.  Ask your question and then include the tag: **sdnDevLab**  (this is how we will find your question).  You will probably also want to add tags like sdn, opendaylight, restconf, openflow, etc depending on your question.
 4.  Check out other [StackOverflow questions related to Elbrys SDN Developer Lab](http://stackoverflow.com/questions/tagged/sdnDevLab)
 
-### OpenDaylight
+### OpenDaylight SDN Developer Lab Q&A
 1.  Go to [OpenDaylight's Q&A section](https://ask.opendaylight.org/questions/)
 2.  In the upper right corner click 'Ask Your Question'
 3.  Ask your question and then include the tag: **sdnDevLab**  (this is how we will find your question).  You will probably also want to add other tags like dlux, restconf, install, openflow, etc depending on your question.
