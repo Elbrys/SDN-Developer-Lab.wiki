@@ -4,13 +4,13 @@ We want everyone to benefit from each other's issues, questions and answers.  To
 1.  Go to [StackOverflow](http://stackoverflow.com/)
 2.  In the upper right corner click 'Ask Question'
 3.  Ask your question and then include the tag: **sdnDevLab**  (this is how we will find your question).  You will probably also want to add tags like sdn, opendaylight, restconf, openflow, etc depending on your question.
-4.  Check out other [StackOverflow questions related to Elbrys SDN Developer Portal](http://stackoverflow.com/questions/tagged/sdnDevLab)
+4.  Check out other [StackOverflow questions related to Elbrys SDN Developer Lab](http://stackoverflow.com/questions/tagged/sdnDevLab)
 
 ### OpenDaylight
 1.  Go to [OpenDaylight's Q&A section](https://ask.opendaylight.org/questions/)
 2.  In the upper right corner click 'Ask Your Question'
 3.  Ask your question and then include the tag: **sdnDevLab**  (this is how we will find your question).  You will probably also want to add other tags like dlux, restconf, install, openflow, etc depending on your question.
-4.  Check out other [OpenDaylight Questions/Answers related to Elbrys SDN Developer Portal](https://ask.opendaylight.org/questions/scope:all/tags:sdnDevLab/)
+4.  Check out other [OpenDaylight questions related to Elbrys SDN Developer Lab](https://ask.opendaylight.org/questions/scope:all/tags:sdnDevLab/)
 
 ### Paid SDN Developer Lab Customers
 If you have a paid subscription to SDN Developer Lab (See [pricing](http://dev.elbrys.com/?page_id=259) ) and you would prefer your question to be private then please send an email to:  support@elbrys.com
