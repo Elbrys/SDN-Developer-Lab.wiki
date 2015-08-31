@@ -12,7 +12,7 @@ This page describes how to get our custom virtual machine image that provides to
         1.  Select 'Start'
         1.  A new terminal window will open and you will see the virtual machine starting
     1. In the running virtual machine
-        1.  Login with _mininet_ as the username and ```mininet``` as the password.
+        1.  Login with ```mininet``` as the username and ```mininet``` as the password.
         1.  Once logged in, go into the FirstSdnApp directory:
    
         ```bash
