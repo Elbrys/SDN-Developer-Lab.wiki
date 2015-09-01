@@ -16,7 +16,7 @@ This page walks you through running your first RESTCONF application.
     1.  Run the FirstRestconfApp application, providing it a set of flags.
 
     ```bash
-    python FirstRestconfApp --id <ID> --secret <SECRET> --server <IP> --port <RPORT>
+    python FirstRestconfApp.py --id <ID> --secret <SECRET> --server <IP> --port <RPORT>
     ```
 
 * Where:
