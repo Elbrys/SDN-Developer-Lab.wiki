@@ -1,14 +1,21 @@
-This page discusses how to configure a [Tallac WiFi Access point](https://www.tallac.com) to use Elbrys' SDN Developer Lab as its OpenFlow controller.  Tallac and Elbrys have partnered and it is much easier to provision a Tallac AP because of this.  You DO NOT need to use 'Add Device' on the SDN Developer Lab dashboard to add a Tallac AP.  It will appear/disappear when your application is running/not running.
+This page discusses how to configure a [Tallac WiFi Access point](https://www.tallac.com) to use Elbrys' SDN Developer Lab as its OpenFlow controller.  Tallac and Elbrys have partnered and it is much easier to provision a Tallac AP because of this.  You DO NOT need to use 'Add Device' on the SDN Developer Lab dashboard to add a Tallac AP.  It will appear/disappear when your OpenNAC application is running/not running.
 
-1. You will need an SDN Developer Lab account. You can create one for free by signing up here: https://sdn-developer.elbrys.com
-1. On your [SDN Developer Lab](https://sdn-developer.elbrys.com) you will need to select and start your ODL controller.  Once started you will see IP address, OpenFlow port and REST port for your SDN Controller.
-1. In the [Tallac cloud management GUI](https://cloud.tallac.com) select the Site that you want to connect.
-1. In the [Tallac cloud management GUI](https://cloud.tallac.com) on the left side, select 'Configuration', then select 'OpenFlow Settings', then select 'Edit'.
+### Pre-requisites
+1. SDN Developer Lab account:  You can create one for free by signing up here: https://sdn-developer.elbrys.com
+1. Running controller: On your [SDN Developer Lab](https://sdn-developer.elbrys.com) you will need to select and start your ODL controller.  Once started you will see IP address, OpenFlow port and REST port for your SDN Controller.
+
+### Connect Tallac To SDN Developer Lab
+1. In [Tallac's cloud management GUI](https://cloud.tallac.com) select the Site that you want to connect.
+1. In the [Tallac's cloud management GUI](https://cloud.tallac.com) on the left side, select 'Configuration', then select 'OpenFlow Settings', then select 'Edit'.
     1. In the 'OpenFlow Settings' configure the following information to connect it with SDN Developer Portal:
          1. OpenFlow Controller:  <IP address of your SDN Developer Portal Controller>  Check the header of the SDN Controller table in [SDN Developer Lab](https://sdn-developer.elbrys.com)
          1. Port:  <OpenFlow port of your SDN Developer Portal>  Check the header of the SDN Controller table in [SDN Developer Lab](https://sdn-developer.elbrys.com)
          1. Use a Secure Connection:  *DISABLE* (uncheck)
     1. Select 'Save'.
+1. The Tallac AP is now configured to use your SDN Developer Lab's OpenFlow controller.
+
+### Test Tallac Connection
+1. 
 1. Your Tallac AP is now connected to SDN Developer Portal.  You may now write an SDN Application to target this AP.  
     1. Check out our first sdn sample application here:  https://github.com/Elbrys/FirstSdnApp
     1. For a Tallac AP the switch id is the VNET identifier for the VNET you create via the [Tallac cloud management GUI](https://cloud.tallac.com).
@@ -44,8 +51,12 @@ This page discusses how to configure a [Tallac WiFi Access point](https://www.ta
 1. Test your AP with SDN Developer Lab by trying out each application in the SDN Developer Lab Sample Applications Github repository.  Do this sequentially as they increase in complexity the OpenFlow features they exercise on your switch.
     1. You will need 'git' installed on your software development machine (your laptop/pc)
     1. Clone the SDN Developer Lab Sample Applications Github repository
-        1. `git clone https://github.com/Elbrys/ODL-S-Sample-Apps.git`
-    1. Change directories into ODL-S-Sample-Apps
+        1. ```git clone https://github.com/Elbrys/OpenNAC-API-Samples.git```
+    1. Change directories into OpenNAC-API-Samples
+
+```bash
+cd OpenNAC-API-Samples
+```
     1. Execute each application in turn
         1. `python app1.py --id <your app id> --secret <your app secret> --switch <your switch's dpid or vnet id> --server <IP address> --port <REST API port>`
             1. You can obtain your ODL-S app id, secret, ip address, REST API port and switch id from your [SDN Developer Lab](http://sdn-developer.elbrys.com/)
