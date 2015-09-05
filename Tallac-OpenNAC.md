@@ -14,8 +14,7 @@ This page discusses how to configure a [Tallac WiFi Access point](https://www.ta
     1. Select 'Save'.
 1. The Tallac AP is now configured to use your SDN Developer Lab's OpenFlow controller.
 
-### Test Tallac Connection
-1. 
+### Test Tallac Connection With Samples
 1. Your Tallac AP is now connected to SDN Developer Portal.  You may now write an SDN Application to target this AP.  
     1. Check out our first sdn sample application here:  https://github.com/Elbrys/FirstSdnApp
     1. For a Tallac AP the switch id is the VNET identifier for the VNET you create via the [Tallac cloud management GUI](https://cloud.tallac.com).
