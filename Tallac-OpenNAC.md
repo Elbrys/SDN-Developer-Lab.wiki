@@ -54,9 +54,9 @@ This page discusses how to configure a [Tallac WiFi Access point](https://www.ta
         1. ```git clone https://github.com/Elbrys/OpenNAC-API-Samples.git```
     1. Change directories into OpenNAC-API-Samples
 
-```bash
-cd OpenNAC-API-Samples
-```
+        ```bash
+        cd OpenNAC-API-Samples
+        ```
     1. Execute each application in turn
         1. `python app1.py --id <your app id> --secret <your app secret> --switch <your switch's dpid or vnet id> --server <IP address> --port <REST API port>`
             1. You can obtain your ODL-S app id, secret, ip address, REST API port and switch id from your [SDN Developer Lab](http://sdn-developer.elbrys.com/)
