@@ -3,8 +3,7 @@ This is where you start to connect a network device to your SDN Developer Lab.  
    1.  Follow the directions you find there.
    1.  Once you have your network device connected you can try-out/write SDN Applications that monitor or control it at the [[sample applications|Try-Sample-Applications]] page.
 
-|       |        | Setup for | Setup for | 
-|       | Vendor | RESTCONF  | OpenNAC   |
+|       | Vendor | Setup for RESTCONF  | Setup for OpenNAC   |
 |-------|--------|-----------|-----------|
 | <a href=url><img src="https://github.com/Elbrys/ODL-S/blob/master/images/tallac.png" align="left" height="48" width="48" ></a> | [Tallac](http://www.tallac.com) | [[ Setup|Tallac-RestConf]] | [[ Setup|Tallac-OpenNAC]] |
 | <a href=url><img src="https://github.com/Elbrys/ODL-S/blob/master/images/pica8.jpeg" align="left" height="48" width="48" ></a> | [Pica8](http://www.pica8.com) | [[ Setup|Pica8-RestConf]] | [[ Setup|Pica8-OpenNAC]] |
