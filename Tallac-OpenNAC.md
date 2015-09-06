@@ -52,10 +52,10 @@ The Elbrys SDN Developer Lab implements Tallac's OFNM protocol so that once you 
 1. Execute each application in turn
 
     ```bash
-    python app1.py --id ID --secret SECRET --switch DPID/VNET --server IP --port RESTPORT
+    python app1.py --id ID --secret SECRET --switch DPID --server IP --port REST
     ```
-    1. You can obtain your ID, SECRET, IP, RESTPORT and DPID/VNET from your [SDN Developer Lab](http://sdn-developer.elbrys.com/)
+    1. You can obtain your ID, SECRET, IP, REST and DPID from your [SDN Developer Lab](http://sdn-developer.elbrys.com/)
         1. ID and SECRET are on the SDN Applications table
         1. IP and RESTPORT are on the SDN Controller table
-        1. DPID/VNET are on the Devices table
+        1. DPID are on the Devices table (note: for Tallac AP you use a VNET ID in place of DPID.  See [[Obtain Tallac AP VNET ID|Tallac-AP-VNET-ID]]
 1. Once you have run the test applications you can now write an SDN Application to target this AP (remember the **DPID** (vnet id) because you will need this when your write/run your SDN application).
