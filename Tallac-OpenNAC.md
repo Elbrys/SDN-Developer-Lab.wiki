@@ -49,7 +49,7 @@ The Elbrys SDN Developer Lab implements Tallac's OFNM protocol so that once you 
     ```bash
     cd OpenNAC-API-Samples
     ```
-1. Execute each application in turn
+1. Execute each application in turn. All applications implement the -h flag to provide help.
 
     ```bash
     python app1.py --id ID --secret SECRET --switch DPID --server IP --port REST
