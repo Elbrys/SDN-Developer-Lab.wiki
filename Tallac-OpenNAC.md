@@ -2,8 +2,9 @@ This page discusses how to use your [Tallac WiFi Access point](https://www.talla
 
 You will learn how to:
 1. [[Configure the Elbrys SDN Developer Lab as your device's OpenFlow controller|Tallac-RestConf]]
-2. Configure the SDN Developer Lab's OpenNAC API for your device.  
-3. Configure the SDN Developer Lab's sample applications for use with your device.
+
+1. Configure the SDN Developer Lab's OpenNAC API for your device.  
+1. Configure the SDN Developer Lab's sample applications for use with your device.
 
 ### Pre-requisites
 1. SDN Developer Lab account:  You can create one for free by signing up here: https://sdn-developer.elbrys.com
