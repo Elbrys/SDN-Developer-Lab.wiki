@@ -4,7 +4,7 @@ For a Tallac AP the switch id is not its DPID, but is instead the Tallac VNET id
 These steps assume you have created a VNET using the [Tallac cloud management GUI](https://cloud.tallac.com).  If you have no VNETs defined then you have no VNET identifiers.
 
 1.  In the [Tallac cloud management GUI](https://cloud.tallac.com) on the left side, near the bottom, select "Developer Docs"
-1.  On the developer docs page, enter your Tallac username and password and select 'Get Token' to obtain a token
+1.  On the developer docs page, enter your _**Tallac**_ username and password and select 'Get Token' to obtain a token
 1.  On the developer docs page, select 'Network Services' to see available commands
 1.  Select GET api/service_provider/network_services
 1.  You will be returned a list of the VNETs you have created in Tallac cloud management GUI.  Find the entry for the VNET to which you want to connect your SDN application.
