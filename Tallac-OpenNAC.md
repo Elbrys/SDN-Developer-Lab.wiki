@@ -1,21 +1,8 @@
-This page discusses how to use your [Tallac WiFi Access point](http://www.tallac.com) with the OpenNAC API of the Elbrys SDN Developer Lab.
+Tallac and Elbrys have partnered and developed a protocol so that once you [[Configure Tallac AP for RestConf API|Tallac-RestConf]] the Tallac AP will auto-configure itself for use with the OpenNAC API.
 
-You will learn how to:
-
-1. [[Configure Tallac AP for RestConf|Tallac-RestConf]]
-1. Configure the SDN Developer Lab's OpenNAC API for your device.  
-1. Configure the SDN Developer Lab's sample applications for use with your device.
-
-### Pre-requisites
-1. SDN Developer Lab account:  You can create one for free by signing up here: https://sdn-developer.elbrys.com
-1. Running controller: On your [SDN Developer Lab](https://sdn-developer.elbrys.com) you will need to select and start your ODL controller.  Once started you will see your SDN Controller's IP address, OpenFlow port and REST port.
-
-
-### Configure the SDN Developer Lab's OpenNAC API for Tallac AP
-Tallac and Elbrys have partnered and developed a protocol so that this step is automatically taken care of for you.  There is nothing you need to do.
+### Test OpenNAC Connection
  
 ### Test Tallac Connection With Samples
-1. Your Tallac AP is now connected to SDN Developer Portal.  You may now write an SDN Application to target this AP.  
     1. Check out our first sdn sample application here:  https://github.com/Elbrys/FirstSdnApp
     1. For a Tallac AP the switch id is the VNET identifier for the VNET you create via the [Tallac cloud management GUI](https://cloud.tallac.com).
          1.  In the [Tallac cloud management GUI](https://cloud.tallac.com) on the left side, near the bottom, select "Developer Docs"
