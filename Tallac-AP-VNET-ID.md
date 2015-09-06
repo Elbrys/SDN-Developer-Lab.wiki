@@ -1,6 +1,8 @@
 For a Tallac AP the switch id is not its DPID, but is instead the Tallac VNET identifier for the VNET you create via the [Tallac cloud management GUI](https://cloud.tallac.com).
 
 ### How To Manually Obtain The Tallac VNET Identifier
+These steps assume you have created a VNET using the [Tallac cloud management GUI](https://cloud.tallac.com).  If you have no VNETs defined then you have no VNET identifiers.
+
 1.  In the [Tallac cloud management GUI](https://cloud.tallac.com) on the left side, near the bottom, select "Developer Docs"
 1.  On the developer docs page, enter your Tallac username and password and select 'Get Token' to obtain a token
 1.  On the developer docs page, select 'Network Services' to see available commands
