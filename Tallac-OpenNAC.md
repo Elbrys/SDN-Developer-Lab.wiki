@@ -40,7 +40,10 @@ The Elbrys SDN Developer Lab implements Tallac's OFNM protocol so that once you 
 1. Test your AP with SDN Developer Lab by trying out each application in the SDN Developer Lab Sample Applications Github repository.  Do this sequentially as they increase in complexity the OpenFlow features they exercise on your switch.
 1. You will need 'git' installed on your software development machine (your laptop/pc)
 1. Clone the SDN Developer Lab Sample Applications Github repository
-    1. ```git clone https://github.com/Elbrys/OpenNAC-API-Samples.git```
+    
+    ```bash
+    git clone https://github.com/Elbrys/OpenNAC-API-Samples.git
+    ```
 1. Change directories into OpenNAC-API-Samples
 
     ```bash
