@@ -3,14 +3,14 @@ Tallac and Elbrys have partnered and developed a protocol so that once you [[Con
 ### Test OpenNAC Connection
  
 1. Check out our first sdn sample application here:  https://github.com/Elbrys/FirstSdnApp
-    1. For a Tallac AP the switch id is the VNET identifier for the VNET you create via the [Tallac cloud management GUI](https://cloud.tallac.com).
-         1.  In the [Tallac cloud management GUI](https://cloud.tallac.com) on the left side, near the bottom, select "Developer Docs"
-         1.  On the developer docs page, enter your Tallac username and password and select 'Get Token' to obtain a token
-         1.  On the developer docs page, select 'Network Services' to see available commands
-         1.  Select GET api/service_provider/network_services
-         1.  You will be returned a list of the VNETs you have created in Tallac cloud management GUI.  Find the entry for the VNET to which you want to connect your SDN application.
+1. For a Tallac AP the switch id is the VNET identifier for the VNET you create via the [Tallac cloud management GUI](https://cloud.tallac.com).
+     1.  In the [Tallac cloud management GUI](https://cloud.tallac.com) on the left side, near the bottom, select "Developer Docs"
+     1.  On the developer docs page, enter your Tallac username and password and select 'Get Token' to obtain a token
+     1.  On the developer docs page, select 'Network Services' to see available commands
+     1.  Select GET api/service_provider/network_services
+     1.  You will be returned a list of the VNETs you have created in Tallac cloud management GUI.  Find the entry for the VNET to which you want to connect your SDN application.
 
-        ```
+         ```
 
          {
          "id": 1095,
@@ -31,18 +31,18 @@ Tallac and Elbrys have partnered and developed a protocol so that once you [[Con
 
         ```
 
-        1.  In the VNET copy the number (and the number only) from the vnet_id entry and use this as the value for 'switch id' on the example SDN application.  In the example above this would be:  1033394176966106949932
-    1. When your application is active the Tallac AP will appear on your 'Switches' table in your [SDN Developer Lab](http://sdn-developer.elbrys.com).  When your application is not active the Tallac AP will no longer appear.
+    1.  In the VNET copy the number (and the number only) from the vnet_id entry and use this as the value for 'switch id' on the example SDN application.  In the example above this would be:  1033394176966106949932
+1. When your application is active the Tallac AP will appear on your 'Switches' table in your [SDN Developer Lab](http://sdn-developer.elbrys.com).  When your application is not active the Tallac AP will no longer appear.
 1. Test your AP with SDN Developer Lab by trying out each application in the SDN Developer Lab Sample Applications Github repository.  Do this sequentially as they increase in complexity the OpenFlow features they exercise on your switch.
-    1. You will need 'git' installed on your software development machine (your laptop/pc)
-    1. Clone the SDN Developer Lab Sample Applications Github repository
-        1. ```git clone https://github.com/Elbrys/OpenNAC-API-Samples.git```
-    1. Change directories into OpenNAC-API-Samples
+1. You will need 'git' installed on your software development machine (your laptop/pc)
+1. Clone the SDN Developer Lab Sample Applications Github repository
+    1. ```git clone https://github.com/Elbrys/OpenNAC-API-Samples.git```
+1. Change directories into OpenNAC-API-Samples
 
-        ```bash
-        cd OpenNAC-API-Samples
-        ```
-    1. Execute each application in turn
-        1. `python app1.py --id <your app id> --secret <your app secret> --switch <your switch's dpid or vnet id> --server <IP address> --port <REST API port>`
-            1. You can obtain your ODL-S app id, secret, ip address, REST API port and switch id from your [SDN Developer Lab](http://sdn-developer.elbrys.com/)
+    ```bash
+    cd OpenNAC-API-Samples
+    ```
+1. Execute each application in turn
+    1. `python app1.py --id <your app id> --secret <your app secret> --switch <your switch's dpid or vnet id> --server <IP address> --port <REST API port>`
+        1. You can obtain your ODL-S app id, secret, ip address, REST API port and switch id from your [SDN Developer Lab](http://sdn-developer.elbrys.com/)
 1. Once you have run the test applications you can now write an SDN Application to target this AP (remember the **DPID** (vnet id) because you will need this when your write/run your SDN application).
