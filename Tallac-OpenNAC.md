@@ -1,4 +1,4 @@
-This page discusses how to use your [Tallac WiFi Access point](https://www.tallac.com) with the OpenNAC API of the Elbrys SDN Developer Lab.
+This page discusses how to use your [Tallac WiFi Access point](http://www.tallac.com) with the OpenNAC API of the Elbrys SDN Developer Lab.
 
 You will learn how to:
 
