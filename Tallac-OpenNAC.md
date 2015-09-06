@@ -50,6 +50,12 @@ The Elbrys SDN Developer Lab implements Tallac's OFNM protocol so that once you 
     cd OpenNAC-API-Samples
     ```
 1. Execute each application in turn
-    1. `python app1.py --id <your app id> --secret <your app secret> --switch <your switch's dpid or vnet id> --server <IP address> --port <REST API port>`
-        1. You can obtain your ODL-S app id, secret, ip address, REST API port and switch id from your [SDN Developer Lab](http://sdn-developer.elbrys.com/)
+
+    ```bash
+    python app1.py --id ID --secret SECRET --switch DPID/VNET --server IP --port RESTPORT
+    ```
+        1. You can obtain your ID, SECRET, IP, RESTPORT and DPID/VNET from your [SDN Developer Lab](http://sdn-developer.elbrys.com/)
+            1. ID and SECRET are on the SDN Applications table
+            1. IP and RESTPORT are on the SDN Controller table
+            1. DPID/VNET are on the Devices table
 1. Once you have run the test applications you can now write an SDN Application to target this AP (remember the **DPID** (vnet id) because you will need this when your write/run your SDN application).
