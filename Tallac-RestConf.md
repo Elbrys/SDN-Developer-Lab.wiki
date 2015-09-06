@@ -9,4 +9,4 @@ To use your Tallac AP with the SDN Developer Lab's RestConf API you need to set 
          1. Port:  _**OpenFlow port of your SDN Developer Portal**_  (Found in the header of the SDN Controller table in [SDN Developer Lab](https://sdn-developer.elbrys.com) )
          1. Use a Secure Connection:  *DISABLE* (uncheck)
     1. Select 'Save'.
-1. The Tallac AP is now configured to use your SDN Developer Lab's OpenFlow controller.
+1. The Tallac AP is now configured to use your SDN Developer Lab's OpenFlow controller and the RESTCONF API is active.
