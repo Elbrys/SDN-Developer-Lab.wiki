@@ -1,5 +1,5 @@
 
-To use your Tallac AP with the SDN Developer Lab's RestConf API you need to set the Lab as the OpenFlow controller for your AP.
+To use your Tallac AP with the SDN Developer Lab's RestConf API you need to set the SDN Developer Lab's controller as the OpenFlow controller for your Tallac AP.
 
 ### Connect SDN Developer Lab Controller as the OpenFlow controller for Tallac AP.
 1. In [Tallac's cloud management GUI](https://cloud.tallac.com) select the Site that you want to connect.
