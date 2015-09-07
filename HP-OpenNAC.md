@@ -17,24 +17,24 @@
         | Datapath Id                   | **DPID** |
 
 
-        1. On console or ssh to switch, obtain the **LOCAL-IP** and **GW-IP**
+1. On console or ssh to switch, obtain the **LOCAL-IP** and **GW-IP**
         
-            ```bash
-            show ip
-            ```
-            1.  NOTE: On the DEFAULT_VLAN line, obtain the IP Address, this is the **LOCAL-IP**.
-            1.  NOTE: At the top of the information, obtain the IP address for the Default Gateway, this is the **GW-IP**
-        1. On console or ssh to switch, obtain the **LOCAL-MAC** 
+    ```bash
+    show ip
+    ```
+    1.  NOTE: On the DEFAULT_VLAN line, obtain the IP Address, this is the **LOCAL-IP**.
+    1.  NOTE: At the top of the information, obtain the IP address for the Default Gateway, this is the **GW-IP**
+1. On console or ssh to switch, obtain the **LOCAL-MAC** 
 
-            ```bash
-            walkmib ifPhysAddress
-            ```
-            1.  NOTE:  For the interface (port) number to which the switch is connected to WAN (router) collect the MAC address, this is the **LOCAL-MAC**
-        1. On console or ssh to switch, obtain the **GW-MAC**
+    ```bash
+    walkmib ifPhysAddress
+    ```
+    1.  NOTE:  For the interface (port) number to which the switch is connected to WAN (router) collect the MAC address, this is the **LOCAL-MAC**
+1. On console or ssh to switch, obtain the **GW-MAC**
 
-            ``bash
-            show mac-address
-            ```
-            1.  NOTE:  For the interface (port) number to which the switch is connected to WAN (router) collect the first MAC address, this is the **GW-MAC**
+    ``bash
+    show mac-address
+    ```
+    1.  NOTE:  For the interface (port) number to which the switch is connected to WAN (router) collect the first MAC address, this is the **GW-MAC**
 
 1. [[Verify or reconnect switch|Verify or Reconnect Switch]]
