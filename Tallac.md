@@ -1,7 +1,5 @@
 This page discusses how to configure a [Tallac WiFi Access point](https://www.tallac.com) to use Elbrys' SDN Developer Lab as its OpenFlow controller.  Tallac and Elbrys have partnered and it is much easier to provision a Tallac AP because of this.  You DO NOT need to use 'Add Device' on the SDN Developer Lab dashboard to add a Tallac AP.  It will appear/disappear when your application is running/not running.
 
-1. You will need an SDN Developer Lab account. You can create one for free by signing up here: https://sdn-developer.elbrys.com
-1. On your [SDN Developer Lab](https://sdn-developer.elbrys.com) you will need to select and start your ODL controller.  Once started you will see IP address, OpenFlow port and REST port for your SDN Controller.
 1. In the [Tallac cloud management GUI](https://cloud.tallac.com) select the Site that you want to connect.
 1. In the [Tallac cloud management GUI](https://cloud.tallac.com) on the left side, select 'Configuration', then select 'OpenFlow Settings', then select 'Edit'.
     1. In the 'OpenFlow Settings' configure the following information to connect it with SDN Developer Portal:
