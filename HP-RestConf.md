@@ -18,6 +18,7 @@
          ```bash
          openflow instance sdnlab
          ```
+         1.  NOTE: we use the name 'sdnlab' but you can use what you like here, but remember what you use for later commands.
     1. Define the listen port:
 
          ```bash
