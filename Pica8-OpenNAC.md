@@ -1,8 +1,4 @@
 1.  [[Configure Pica8 switch to use RESTCONF API|Pica8-RestConf]] (it is a prerequisite for OpenNAC API)
-1.  Make minimum set of physical connections on HP switch
-    1.  Connect at least one endpoint/host to the OpenFlow controlled ports.
-    1.  Connect a WAN connection (allowing endpoints to connect to devices outside their LAN) to one of the OpenFlow controlled ports.
-    1.  Connect an OpenFlow control connection to the port configured for OpenFlow control.
 1.  Now you need to configure OpenNAC parameters on the [SDN Developer Lab](http://sdn-developer.elbrys.com)
     1. On [SDN Developer Lab](sdn-developer.elbrys.com), you need to add the switch on the Devices table (if you already added the device then you do not need to add it again, just double check the values and then 'Reconnect Device').
         1. On the Devices table click Add Device
