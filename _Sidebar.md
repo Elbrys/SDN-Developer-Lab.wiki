@@ -1,6 +1,7 @@
+* [[Home|wiki]]
 * [[Quickstart|Quick-Start-Guide]]
 * [[APIs|APIs]]
 * [[Switches|Connect-Network-Device]]
-* [[Apps|Try-Sample-Applications]]
+* [[Sample Apps|Try-Sample-Applications]]
 * [[Develop|Develop-Applications]]
 * [[Support|Community-And-Support]]
