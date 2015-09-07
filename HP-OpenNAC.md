@@ -1,4 +1,8 @@
 1.  [[Configure HP switch to use RESTCONF API|HP-RestConf]] (it is a prerequisite for OpenNAC API)
+1.  Make minimum set of physical connections on HP switch
+    1.  Connect at least one endpoint/host to the OpenFlow controlled ports.
+    1.  Connect a WAN connection (allowing endpoints to connect to devices outside their LAN) to one of the OpenFlow controlled ports.
+    1.  Connect an OpenFlow control connection to the port configured for OpenFlow control.
 1.  Now you need to configure OpenNAC parameters on the [SDN Developer Lab](http://sdn-developer.elbrys.com)
     1. On [SDN Developer Lab](sdn-developer.elbrys.com), you need to add the switch on the Devices table (if you already added the device then you do not need to add it again, just double check the values and then 'Reconnect Device').
         1. On the Devices table click Add Device
@@ -16,7 +20,8 @@
         | WAN PORT                      | **WAN-PORT** |
         | Datapath Id                   | **DPID** |
 
-
+1. The port number to which you connected the WAN is the **WAN-PORT**
+1. The port number(s) to which you connected the endpoints (hosts) are the **PORTS**
 1. On console or ssh to switch, obtain the **LOCAL-IP** and **GW-IP**
         
     ```bash
