@@ -5,7 +5,7 @@ This is the standard REST-like API provided by the OpenDaylight controller.  In 
 
 * Elbrys OpenDaylight Lithium
     * Version 1.6: 
-        * Base API
+        * Base Controller API
         * OpenFlow API
 
 ### OpenNAC API
