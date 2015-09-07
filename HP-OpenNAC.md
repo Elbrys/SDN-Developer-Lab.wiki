@@ -1,0 +1,1 @@
+1.  [[Configure HP switch to use RESTCONF API|HP-RestConf]] (it is a prerequisite for OpenNAC API)
