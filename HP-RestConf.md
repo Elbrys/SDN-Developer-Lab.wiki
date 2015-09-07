@@ -1,7 +1,10 @@
 1. Connect to HP switch via console connection or SSH
 1. In console/ssh session:
     1. Enter the global configuration mode:
-         1. `configure`
+
+         ```bash
+         configure
+         ```
     1. Define the OpenFlow controller:
 
          ```bash
