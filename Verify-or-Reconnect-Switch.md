@@ -1,0 +1,2 @@
+1. On [SDN Developer Lab](http://sdn-developer.elbrys.com), hit your browser's 'refresh' button.  Check the devices table.  Switches will indicate their connected status.   
+1. If the connection between the switch and SDN Developer Lab controller is ever broken (via power down of switch, or network disconnect) then you will only need to start the switch and then go to [SDN Developer Lab](http://sdn-developer.elbrys.com) and click 'Reconnect Device'.
