@@ -39,7 +39,8 @@
 1. On console for ssh to switch, obtain the **DPID**
 
     ```bash
-    show openflow instance odls
+    show openflow instance sdnlab
     ```
+    1.  NOTE:  We use the name 'sdnlab' for the instance, if you did not use this when you created the openflow instance then you need to replace 'sdnlab' with the name you used.
     1.  NOTE:  Collect the Datapath ID (you can ignore leading zeros), this is the **DPID**.  
 1. [[Verify or reconnect switch|Verify or Reconnect Switch]]
