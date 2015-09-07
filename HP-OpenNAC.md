@@ -36,5 +36,4 @@
     show mac-address
     ```
     1.  NOTE:  For the interface (port) number to which the switch is connected to WAN (router) collect the first MAC address, this is the **GW-MAC**
-
 1. [[Verify or reconnect switch|Verify or Reconnect Switch]]
