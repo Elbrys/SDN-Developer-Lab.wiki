@@ -35,7 +35,7 @@
     ```
     1. ![Mininet arp Command Output](https://github.com/Elbrys/ODL-S/blob/master/images/mininet-arp.png)
 1.  Notice that when you ran FirstSwitch.py (see [[Mininet RESTCONF|Mininet-RestConf]]) it provided output that had information about the switch that you will need.  Here you will find **LOCAL-IP**, **LOCAL-MAC** and **DPID**.  In the example above the LOCAL-IP is 10.0.2.15, LOCAL-MAC is 4e:59:61:94:10:ee and DPID is 4e59619410ee.
-1.  At `mininet>` prompt enter the ports command.  This will output the port numbers for Mininet switch.  One of these is the WAN port, one is the LOCAL port and the rest are the ports to which end-user devices are connected.  If you followed the steps above then the port number next to 'eth2' is the WAN port (call this **WAN-PORT**).  The LOCAL port will be next to 'lo', and may be ignored.  The remaining port numbers are for end-user devices (call these **PORTS**).  In the example the WAN-PORT is 1 and PORTS is 2.  If there had been another end-user port (say 3) then PORTS would have been 2,3.
+1.  At `mininet>` prompt enter the ports command.  This will output the port numbers for Mininet switch.  One of these is the WAN port, one is the LOCAL port and the rest are the ports to which end-user devices are connected.  If you followed the steps above then the port number next to 'eth2' is the WAN port (call this **WAN-PORT**).  The LOCAL port will be next to 'lo', and may be ignored.  The remaining port numbers are for end-user devices (call these **PORTS**).  In the example the WAN-PORT is 2 and PORTS is 1.  If there had been another end-user port (say 3) then PORTS would have been 1,3.
 
     ```bash
     ports
