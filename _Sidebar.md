@@ -1,4 +1,4 @@
-* [[Home|wiki]]
+* [[Home|Home]]
 * [[Quickstart|Quick-Start-Guide]]
 * [[APIs|APIs]]
 * [[Switches|Connect-Network-Device]]
