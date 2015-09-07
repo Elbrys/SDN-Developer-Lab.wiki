@@ -39,4 +39,7 @@ This page describes how to get our custom virtual machine image that provides to
             * _**OFPort**_:  TCP port number that the controller is listening on for OpenFlow connections.  It is found in the 'SDN Controller' table on the [SDN Developer Lab](http://sdn-developer.elbrys.com) screen.
         1.  At this point Mininet runs, creates a virtual switch, connects it to your SDN Developer Lab and connects two virtual hosts (endpoints) to the virtual switch.  Leave this window open and running.
         1.  Return to [[Quick Start Guide|Quick-Start-Guide]]
+
+### Notes
+1.  If you want a different topology with more hosts, switches or connections then make a copy of FirstSwitch.py and edit it and then run it instead of FirstSwitch.py.
         
