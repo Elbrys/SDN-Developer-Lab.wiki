@@ -29,6 +29,7 @@
     ```
     1.  NOTE: On the DEFAULT_VLAN line, obtain the IP Address, this is the **LOCAL-IP**.
     1.  NOTE: At the top of the information, obtain the IP address for the Default Gateway, this is the **GW-IP**
+1. The **GW-MASK** is the mask defines those bits of the IP Address that are within the LAN and which are outside of it (e.g. 255.255.255.0 indicates that the first three groupings in IP are the same for all devices within the LAN)
 1. On console or ssh to switch, obtain the **LOCAL-MAC** 
 
     ```bash
