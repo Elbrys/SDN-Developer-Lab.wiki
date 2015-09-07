@@ -16,9 +16,10 @@
 | WAN PORT                      | **WAN-PORT** |
 | Datapath Id                   | **DPID** |
 
+
         1. On console or ssh to switch, obtain the **LOCAL-IP** and **GW-IP**
         
-            ``bash
+            ```bash
             show ip
             ```
             1.  NOTE: On the DEFAULT_VLAN line, obtain the IP Address, this is the **LOCAL-IP**.
