@@ -4,17 +4,17 @@
         1. On the Devices table click Add Device
         1. Enter the values about your device from following table (see below table on how to obtain these values), when complete click save.
 
-| ODL-S Add Device Field        | Value To Enter           |
-| ----------------------------- |--------------------------|
-| Friendly Name                 | Enter a string that will mean something to you.  (e.g. MyHPSwitch)|
-| Local IPv4 Address            | **LOCAL-IP** |
-| Local MAC                     | **LOCAL-MAC** |
-| Gateway IP Address            | **GW-IP** |
-| Gateway Mask                  | **GW-MASK** |
-| Gateway MAC                   | **GW-MAC** |
-| PORTS                         | **PORTS** |
-| WAN PORT                      | **WAN-PORT** |
-| Datapath Id                   | **DPID** |
+        | ODL-S Add Device Field        | Value To Enter           |
+        | ----------------------------- |--------------------------|
+        | Friendly Name                 | Enter a string that will mean something to you.  (e.g. MyHPSwitch)|
+        | Local IPv4 Address            | **LOCAL-IP** |
+        | Local MAC                     | **LOCAL-MAC** |
+        | Gateway IP Address            | **GW-IP** |
+        | Gateway Mask                  | **GW-MASK** |
+        | Gateway MAC                   | **GW-MAC** |
+        | PORTS                         | **PORTS** |
+        | WAN PORT                      | **WAN-PORT** |
+        | Datapath Id                   | **DPID** |
 
 
         1. On console or ssh to switch, obtain the **LOCAL-IP** and **GW-IP**
