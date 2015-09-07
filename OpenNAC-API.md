@@ -3,8 +3,5 @@ The Elbrys OpenNAC API provides the ability to program your network via a high-l
 ### Reference Documentation
 * [OpenNAC API Reference (it will take 10 seconds to render)](http://sdn-app4-staging.elbrys.com:8080/api/ape/index.html)
 
-### Sample Applications
-* [OpenSource Python Applications](https://github.com/Elbrys/OpenNAC-API-Samples)
-
 ### Demonstration Applications
 * [Commercial Applications Created With OpenNAC](http://dev.elbrys.com/?page_id=169)
