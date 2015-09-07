@@ -1,5 +1,5 @@
 This is where you start to connect a network device to your SDN Developer Lab.  The process is:
-   1.  Decide which API(s) your application will use.
+   1.  [[Decide which API(s) your application will use.|APIs]]
    1.  Select your network device vendor from table below.  Don't see your vendor?  Try the general process (last bullet below), also email us your vendor so we can add it: [support@elbrys.com](mailto:support@elbrys.com)
    1.  Find the column for the API(s) your application will use and follow the directions you find there.
    1.  Once you have your network device connected you can try-out/write SDN Applications that monitor or control it at the [[sample applications|Try-Sample-Applications]] page.
