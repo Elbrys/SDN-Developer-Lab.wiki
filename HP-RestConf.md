@@ -24,7 +24,7 @@
          ```bash
          listen-port OFPORT
          ```
-         1. OFPORT are on the SDN Controller table on [SDN Developer Lab](http://sdn-developer.elbrys.com/)
+         1. OFPORT can be found on the SDN Controller table on [SDN Developer Lab](http://sdn-developer.elbrys.com/)
     1. Define the VLAN that will be controlled by OpenFlow:
          
          ```bash
