@@ -11,21 +11,13 @@
         | Add Device Field        | Value To Enter           |
         | ----------------------------- |--------------------------|
         | Friendly Name                 | Enter a string that will mean something to you.  (e.g. MyHPSwitch)|
-        | Local IPv4 Address            | **LOCAL-IP** |
-        | Local MAC                     | **LOCAL-MAC** |
-        | Gateway IP Address            | **GW-IP** |
-        | Gateway Mask                  | **GW-MASK** |
-        | Gateway MAC                   | **GW-MAC** |
-        | PORTS                         | **PORTS** |
-        | WAN PORT                      | **WAN-PORT** |
-        | Datapath Id                   | **DPID** |
+        | Local IPv4 Address            | This is the IP address your switch is using on its wan port to the internet. |
+        | Local MAC                     | This is the MAC address your switch is using on its wan port to the internet. |
+        | Gateway IP Address            | This is the IP address of the gateway that your switch communicates through on the WAN port to get to the internet. |
+        | Gateway Mask                  | This is the IP mask defining the subnet on the LAN on which your switch communicates to the gateway. |
+        | Gateway MAC                   | This is the MAC address of the gateway that your switch communicates through on the WAN port to get to the internet. |
+        | PORTS                         | This is a list of port numbers (as defined within your switch and used by openflow rules) of the ports to which endpoints connect.  This defines all the ports that will be controlled by ODL-S.  All others will be left 'unmanaged' meaning ODL-S will let traffic pass through them. |
+        | WAN PORT                      | This is one port number (as defined within your switch and used by openflow rules) of the port out which your switch is able to communicate with the gateway. |
+        | Datapath Id                   | This is the datapath id that the switch reports to the OpenFlow controller.  Check your switch vendor's documentation on how to obtain this.  Datapath id is an OpenFlow element so you will likely find it in your switch's openflow documentation. |
 
-1. **DPID** - This is the datapath id that the switch reports to the OpenFlow controller.  Check your switch vendor's documentation on how to obtain this.  Datapath id is an OpenFlow element so you will likely find it in your switch's openflow documentation.
-1. **LOCAL-IP** - This is the IP address your switch is using on its wan port to the internet.
-1. **LOCAL-MAC** - This is the MAC address your switch is using on its wan port to the internet.
-1. **GW-IP** - This is the IP address of the gateway that your switch communicates through on the WAN port to get to the internet.
-1. **GW-MAC** - This is the MAC address of the gateway that your switch communicates through on the WAN port to get to the internet.
-1. **GW-MASK** - This is the IP mask defining the subnet on the LAN on which your switch communicates to the gateway.
-1. **PORTS** - This is a list of port numbers (as defined within your switch and used by openflow rules) of the ports to which endpoints connect.  This defines all the ports that will be controlled by ODL-S.  All others will be left 'unmanaged' meaning ODL-S will let traffic pass through them.
-1. **WAN-PORT** - This is one port number (as defined within your switch and used by openflow rules) of the port out which your switch is able to communicate with the gateway.
 1. [[Verify or reconnect switch|Verify or Reconnect Switch]]
