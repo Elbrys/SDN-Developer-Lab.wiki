@@ -36,4 +36,10 @@
     show mac-address
     ```
     1.  NOTE:  For the interface (port) number to which the switch is connected to WAN (router) collect the first MAC address, this is the **GW-MAC**
+1. On console for ssh to switch, obtain the **DPID**
+
+    ```bash
+    show openflow instance odls
+    ```
+    1.  NOTE:  Collect the Datapath ID (you can ignore leading zeros), this is the **DPID**.  
 1. [[Verify or reconnect switch|Verify or Reconnect Switch]]
