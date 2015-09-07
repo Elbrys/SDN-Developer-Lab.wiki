@@ -89,7 +89,7 @@
     1. Commit your changes:
 
          ```bash
-         write mem`
+         write mem
          ```
     1. Validate your changes:
 
