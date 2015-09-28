@@ -6,7 +6,7 @@ This page provides you with sample applications to both try out as well as learn
 ### RESTCONF Applications
 * [[Quickstart|Quick-Start-Guide]]
 * Sample applications with source code:
-    * [Python RESTCONF sample applications](http://github.com/brcdcomm/pybvcsamples)
+    * [Python RESTCONF sample applications - see samples folder](https://github.com/BRCDcomm/pybvc)
     * [Perl RESTCONF sample applications](http://github.com/brcdcomm/perlbscsamples)
     * [Ruby RESTCONF sample applications](http://github.com/brcdcomm/rubybvcsamples)
 
