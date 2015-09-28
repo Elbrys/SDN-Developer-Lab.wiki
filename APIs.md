@@ -4,7 +4,7 @@ The SDN Developer Lab supports more than one northbound API that your applicatio
 This is the standard REST-like API provided by the OpenDaylight controller.  In reality, it provides one or more logically grouped set of functions.  OpenDaylight consists of the core 'controller' module and then any number of other optional modules.  Which groups of functions are supported at the northbound API depends on which optional modules are enabled.  So, the northbound API support depends on which vendor's distribution you select.  We list the distributions available today in the SDN Developer Lab and list its available northbound functions.
 
 * Elbrys OpenDaylight Lithium
-    * Version 1.6: 
+    * Version 1.0.11: 
         * Base Controller API
         * OpenFlow API
 
