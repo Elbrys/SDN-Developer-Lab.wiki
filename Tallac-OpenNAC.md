@@ -8,5 +8,5 @@ The Elbrys SDN Developer Lab implements Tallac's OFNM protocol so that once you 
 
 then the SDN Developer Lab will communicate with the Tallac AP and auto-configure the OpenNAC API for the Tallac AP and it will appear in the Devices table on the SDN Developer Lab.  You should refresh the Developer Lab dashboard while the SDN Application is running.
 
-We have tested this with this Tallac firmware version:  SDM-WP1F-release-3.0.11-488
+We have tested this with Tallac firmware version:  SDM-WP1F-release-3.0.11-488
 
