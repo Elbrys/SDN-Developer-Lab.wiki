@@ -4,7 +4,7 @@ This page describes how to configure to use OpenNAC API with Tallac AP.
 
 The Elbrys SDN Developer Lab implements Tallac's OFNM protocol so that once you all these steps:
 * [[Configure Tallac AP for RestConf API|Tallac-RestConf]]  
-* run an SDN application (try app1 here [[ | ]]) 
+* run an SDN application (try app1 from the [[OpenNAC Sample Applications | OpenNAC-Sample-Apps]]) 
 
 then the SDN Developer Lab will communicate with the Tallac AP and auto-configure the OpenNAC API for the Tallac AP.
 
