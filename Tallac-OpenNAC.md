@@ -10,5 +10,5 @@ In order for this to work you must first carry out these steps:
 
 Once you have completed these steps, the SDN Developer Lab will communicate with the Tallac AP and auto-configure the OpenNAC API for the Tallac AP and it will appear in the Devices table on the SDN Developer Lab dashboard.  You should refresh the Developer Lab dashboard while the SDN Application is running.
 
-We have tested this with Tallac firmware version:  SDM-WP1F-release-3.0.11-488
+We last tested with Tallac firmware version:  SDM-WP1F-release-3.0.11-488
 
