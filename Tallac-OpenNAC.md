@@ -5,8 +5,9 @@ This page describes how to configure to use OpenNAC API with Tallac AP.
 The Elbrys SDN Developer Lab implements Tallac's OFNM protocol.  This means that the SDN Developer lab will communicate with the AP to determine the required information.
 
 In order for this to work you must first carry out these steps:
-* [[Configure Tallac AP for RestConf API|Tallac-RestConf]]  
-* run an SDN application.  Try app1.py from the [[OpenNAC Sample Applications | OpenNAC-Sample-Apps]].
+* [[Configure Tallac AP for RestConf API|Tallac-RestConf]] 
+* configure a VNET on the Tallac AP using the Configuration:Virtual Networks tab on the left side of Tallac's management screen. 
+* run an SDN application that targets the VNET you created.  Try app1.py from the [[OpenNAC Sample Applications | OpenNAC-Sample-Apps]].
 
 Once you have completed these steps, the SDN Developer Lab will communicate with the Tallac AP and auto-configure the OpenNAC API for the Tallac AP and it will appear in the Devices table on the SDN Developer Lab dashboard.  You should refresh the Developer Lab dashboard while the SDN Application is running.
 
